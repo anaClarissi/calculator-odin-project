@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="html, css, javaScript">
+    <meta name="description" content="The Odin Project Calulator">
+    <meta name="author" content="Ana Clarissi">
+
+    <title>Calulator</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="src/css/style.css">
+
+</head>
+<body>
+
+    <main class="container">
+
+        <div class="calculator">
+
+            <div class="display">
+
+                <input type="number" name="first-numbers" id="first-numbers">
+
+                <div class="operator-content" id="current-operator-content">
+                    <i class="fa-solid fa-plus" data-value="+"></i>
+                </div>
+
+                <input type="number" name="last-numbers" id="last-numbers">
+
+                <div class="operator-content" id="equal-content">
+                    <i class="fa-solid fa-equals"></i>
+                </div>
+
+                <div class="result"></div>
+
+            </div>
+
+            <div class="operators-container">
+
+                <button class="operator" data-value="+"><i class="fa-solid fa-plus"></i></button>
+
+                <button class="operator" data-value="-"><i class="fa-solid fa-minus"></i></button>
+                
+                <button class="operator" data-value="*"><i class="fa-solid fa-xmark"></i></button>
+                
+                <button class="operator" data-value="/"><i class="fa-solid fa-divide"></i></button>
+                
+                <button class="operator" data-value="%"><i class="fa-solid fa-percent"></i></button>
+                
+                <button class="operator" data-value="="><i class="fa-solid fa-equals"></i></button>
+
+                <button class="operator" data-value="RESET"><i class="fa-solid fa-arrow-rotate-left"></i></button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="src/js/script.js"></script>
+
+</body>
+</html>
