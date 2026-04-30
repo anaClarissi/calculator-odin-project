@@ -25,39 +25,69 @@
 
         <div class="calculator">
 
-            <div class="display">
+            <div class="display" id="display">
 
-                <input type="number" name="first-numbers" id="first-numbers">
-
-                <div class="operator-content" id="current-operator-content">
-                    <i class="fa-solid fa-plus" data-value="+"></i>
-                </div>
-
-                <input type="number" name="last-numbers" id="last-numbers">
-
-                <div class="operator-content" id="equal-content">
-                    <i class="fa-solid fa-equals"></i>
-                </div>
-
-                <div class="result"></div>
-
+                <div id="last-number-digited"></div>
+                
+                <div id="current-number">0</div>
+                
             </div>
 
             <div class="operators-container">
 
-                <button class="operator" data-value="+"><i class="fa-solid fa-plus"></i></button>
+                
+                <button class="operator basic" data-value="%"><i class="fa-solid fa-percent"></i></button>
 
-                <button class="operator" data-value="-"><i class="fa-solid fa-minus"></i></button>
-                
-                <button class="operator" data-value="*"><i class="fa-solid fa-xmark"></i></button>
-                
-                <button class="operator" data-value="/"><i class="fa-solid fa-divide"></i></button>
-                
-                <button class="operator" data-value="%"><i class="fa-solid fa-percent"></i></button>
-                
-                <button class="operator" data-value="="><i class="fa-solid fa-equals"></i></button>
+                <button class="operator special" data-value="clear-entry">CE</button>
 
-                <button class="operator" data-value="RESET"><i class="fa-solid fa-arrow-rotate-left"></i></button>
+                <button class="operator special" data-value="clear">C</button>
+
+                <button class="operator special" data-value="del"><i class="fa-solid fa-delete-left"></i></button>
+                
+                
+                <button class="operator advanced" data-value="1/X">1/X</button>
+
+                <button class="operator advanced" data-value="pow"><i class="fa-solid fa-superscript"></i></button>
+
+                <button class="operator advanced" data-value="sqrt"><i class="fa-solid fa-square-root-variable"></i></button>
+
+                <button class="operator basic" data-value="/"><i class="fa-solid fa-divide"></i></button>
+
+
+                <button class="number" data-value="7">7</button>
+
+                <button class="number" data-value="8">8</button>
+
+                <button class="number" data-value="9">9</button>
+                
+                <button class="operator basic" data-value="*"><i class="fa-solid fa-xmark"></i></button>
+
+
+                <button class="number" data-value="4">4</button>
+
+                <button class="number" data-value="5">5</button>
+
+                <button class="number" data-value="6">6</button>
+                
+                <button class="operator basic" data-value="-"><i class="fa-solid fa-minus"></i></button>
+
+
+                <button class="number" data-value="1">1</button>
+
+                <button class="number" data-value="2">2</button>
+
+                <button class="number" data-value="3">3</button>
+                
+                <button class="operator basic" data-value="+"><i class="fa-solid fa-plus"></i></button>
+
+                
+                <button class="operator advanced" data-value="+-"><i class="fa-solid fa-plus-minus"></i></button>
+                
+                <button class="number" data-value="0">0</button>
+                
+                <button class="operator special" data-value=".">.</i></button>
+                
+                <button class="operator special" data-value="="><i class="fa-solid fa-equals"></i></button>
 
             </div>
 
